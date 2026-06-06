@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles/output.css" />
+    <title>Cardápio da Padaria</title>
+  </head>
+  <body>
+    <header class="w-full h-[420px] bg-zinc-900 bg-home bg-cover bg-center">
+      <div class="w-full h-full flex flex-col justify-center items-center">
+        <img
+          src="./assets/hamb-1.png"
+          alt="Logo Burgue"
+          class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-200"
+        />
+        <h1 class="text-4xl mb-2 mt-4 font-bold text-white">MAZ</h1>
+        <span class="items-center text-1x1 text-white font- fontfont-medium"
+          >Rua General Góis Monteiro, 155 - Loja Q | Botafogo</span
+        >
+        <div class="bg-green-600 px-4 py-1 rounded-lg mt-4" id="date-span">
+          <span class="text-white font-medium"> Seg à Sáb 18:00 as 22:00 </span>
+        </div>
+      </div>
+    </header>
+    <h2 class="text-2x1 md:text-3x1 font-bold text-center mt-4 mb-5">
+      Conheça o nosso cardápio
+    </h2>
+
+    <div id="menu">
+      <main
+        class="grid grid-cols-1 md:grid-cols-2 gap-6 mx-auto max-w-7xl px-3 mb-16 justify-items-center"
+      >
+        <div class="flex gap-2">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/hamb-1.png"
+            alt="Croissant Recheado"
+          />
+          <div>
+            <p class="font-bold">Croissant Recheado</p>
+            <p>Feito fresquinho na casa, recheado com mexidos.</p>
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$32.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Croissant Recheado"
+                data-price="32.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-2">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/hamb-2.png"
+            alt="Cone Croissant"
+          />
+          <div>
+            <p class="font-bold">Cone Croissant</p>
+            <p>Cone Croissant, feito na chapa com queijo da casa.</p>
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$22.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Cone Croissant"
+                data-price="22.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-2">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/hamb-3.png"
+            alt="Omelette Maz"
+          />
+          <div>
+            <p class="font-bold">Omelette Maz</p>
+            <p>
+              Ovos batidos, salada fresca, parmesão ralado e pão <br />brioche
+              tostado.
+            </p>
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$34.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Omelette Maz"
+                data-price="34.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-2">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/hamb-4.png"
+            alt="Breakfast Plate"
+          />
+          <div>
+            <p class="font-bold">Breakfast Plate</p>
+            <p>
+              Omelete japonesa, abacate, requeijão, da casa, <br />
+              soudogh tostado com manteiga e geleia sazonal.
+            </p>
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$42.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Breakfast Plate"
+                data-price="42.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <div class="mx-auto max-w-7x1 px-2 my-2">
+        <h2 class="font-bold text-3x1">Bebidas</h2>
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 gap-6 mx-auto max-w-7xl px-3 mb-16 justify-items-center"
+        id="menu"
+      >
+        <!-- Espresso -->
+        <div class="flex gap-2 w-full">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/refri-1.png"
+            alt="Espresso"
+          />
+
+          <div>
+            <p class="font-bold">Espresso</p>
+            <p>Café intenso e encorpado.</p>
+
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$10.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Espresso"
+                data-price="10.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Espresso Duplo -->
+        <div class="flex gap-2 w-full">
+          <img
+            class="w-28 h-28 rounded-md hover:-rotate-2 duration-400 shadow-2xl"
+            src="./assets/refri-2.png"
+            alt="Espresso Duplo"
+          />
+
+          <div>
+            <p class="font-bold">Espresso Duplo</p>
+            <p>Duas doses de expresso, mais forte e aromático.</p>
+
+            <div class="flex items-center justify-between mt-3">
+              <p class="font-bold">R$15.00</p>
+
+              <button
+                class="bg-gray-900 px-3 rounded add-to-cart-btn"
+                data-name="Espresso Duplo"
+                data-price="15.00"
+              >
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   <div class="bg-black/80 fixed w-full h-full left-0 top-0 z-[99]"></div>
+
+
+    <footer
+      class="w-full bg-red-500 py-2 fixed bottom-0 z-40 flex items-center justify-center"
+    >
+      <button class="flex items-center justify-center text-white gap-2">
+        (<span id="card-count">0</span>) Veja o carrinho
+        <i class="fa fa-shopping-cart text-lg text-white"></i>
+      </button>
+    </footer>
+  </body>
+</html>
